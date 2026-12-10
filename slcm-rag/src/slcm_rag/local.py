@@ -21,7 +21,11 @@ def open_local_index(collection_name: str | None = None) -> Iterator[QdrantIndex
         return [vector.tolist() for vector in model.embed(texts)], None
 
     with closing(
-        QdrantClient(url=os.getenv("QDRANT_URL", "http://127.0.0.1:6333"), timeout=10)
+        QdrantClient(
+            url=os.getenv("QDRANT_URL", "http://127.0.0.1:6333"),
+            api_key=os.getenv("QDRANT_API_KEY") or None,
+            timeout=10,
+        )
     ) as client:
         yield QdrantIndex(
             client,
