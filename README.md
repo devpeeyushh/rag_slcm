@@ -47,4 +47,4 @@ For hosting choices and the storage change needed before splitting API and worke
 
 ## Checks completed and remaining
 
-Backend and RAG Ruff checks, the frontend production build, and Compose configuration validation pass. Build the images and verify the live browser/API flow before a public launch.
+Backend and RAG Ruff checks, the frontend production build, and Compose configuration validation pass. The local Docker images built, the database migration and demo seed completed, and the API health endpoint, frontend, and API docs returned successfully. RAG indexing and answers still require a newly rotated `GEMINI_API_KEY` in the ignored local `.env`; run retrieval evaluation with approved policies before a public launch.
