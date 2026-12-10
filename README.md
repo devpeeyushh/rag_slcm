@@ -47,4 +47,4 @@ For hosting choices and the storage change needed before splitting API and worke
 
 ## Checks completed and remaining
 
-The Python dependency lock is current (uv 0.13.13); backend Ruff checks and the frontend production build pass. The Compose image build and live browser/API flow have not been run because Docker is unavailable in this environment.
+Backend and RAG Ruff checks, the frontend production build, and Compose configuration validation pass. Build the images and verify the live browser/API flow before a public launch.
