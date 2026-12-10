@@ -138,8 +138,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         except Exception:
             pass
         try:
+            qdrant_key = settings.qdrant_api_key.get_secret_value()
             checks["qdrant"] = httpx.get(
-                settings.qdrant_url.rstrip("/") + "/readyz", timeout=2
+                settings.qdrant_url.rstrip("/") + "/readyz",
+                headers={"api-key": qdrant_key} if qdrant_key else {},
+                timeout=2,
             ).is_success
         except httpx.HTTPError:
             pass

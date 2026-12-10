@@ -33,6 +33,7 @@ class Settings(BaseSettings):
     data_module: str = "slcm_data"
     rag_module: str = "slcm_rag"
     qdrant_url: str = "http://localhost:6333"
+    qdrant_api_key: SecretStr = SecretStr("")
     qdrant_collection: str = "slcm_docs_bge_small_en_v1_5"
     gemini_api_key: SecretStr = SecretStr("")
     embedding_model: str = "BAAI/bge-small-en-v1.5"
