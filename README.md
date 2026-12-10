@@ -33,6 +33,8 @@ For Vite hot reload, copy slcm-frontend/.env.example to slcm-frontend/.env, star
 
 The backend contract is in slcm-backend/contracts/openapi.json. This unified repository includes the frontend, backend, data module, and RAG module as ordinary folders for one-command deployment. The upstream teammate repositories remain untouched in the original project folder. This combined repository starts with an integration baseline; import upstream history with Git subtree later only if you need the earlier per-repository commits.
 
+For hosting choices and the storage change needed before splitting API and worker, see [DEPLOYMENT.md](DEPLOYMENT.md).
+
 ## Remaining steps that need your input or institutional access
 
 - Replace the generic demo login and profiles with institution-approved account creation and identity data. The backend currently has no institutional SSO or admin provisioning workflow.
