@@ -303,7 +303,8 @@ export const documentService = {
     const apiMetadata = {
       title: metadata.title.trim(),
       category: metadata.category,
-      department: metadata.department.trim().toUpperCase(),
+      department: 'ALL',
+      issuing_department: metadata.department.trim(),
       academic_year: academicYear,
       effective_date: metadata.effectiveDate || null,
       expires_on: metadata.expiryDate || null,
@@ -318,7 +319,7 @@ export const documentService = {
       const now = new Date().toISOString();
       const document = mapApiDocument({
         id: queued.document_id, title: metadata.title, category: metadata.category,
-        department: metadata.department.toUpperCase(), academic_year: academicYear,
+        department: 'ALL', issuing_department: metadata.department.trim(), academic_year: academicYear,
         effective_date: metadata.effectiveDate || null, expires_on: metadata.expiryDate || null,
         visibility: 'students', source_url: apiMetadata.source_url, version: 1,
         status: 'queued', original_filename: file.name, file_type: fileValidation.extension,

@@ -109,6 +109,7 @@ def list_documents(
                 title=document.title,
                 category=metadata["category"],
                 department=metadata.get("department", "ALL"),
+                issuing_department=metadata.get("issuing_department"),
                 academic_year=metadata.get("academic_year"),
                 effective_date=metadata.get("effective_date"),
                 expires_on=metadata.get("expires_on"),

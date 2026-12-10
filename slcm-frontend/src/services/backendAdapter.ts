@@ -52,6 +52,7 @@ export interface ApiDocument {
   title: string;
   category: DocumentCategory;
   department: string;
+  issuing_department?: string | null;
   academic_year: string | null;
   effective_date: string | null;
   expires_on: string | null;
@@ -166,7 +167,7 @@ export function mapApiDocument(item: ApiDocument): PolicyDocument {
     code: `DOC-${item.id.slice(0, 8).toUpperCase()}`,
     title: item.title,
     category: item.category,
-    department: item.department,
+    department: item.issuing_department ?? item.department,
     academicYear: item.academic_year ?? '',
     effectiveDate: item.effective_date ?? '',
     expiryDate: item.expires_on ?? undefined,

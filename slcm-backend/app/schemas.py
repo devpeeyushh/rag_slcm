@@ -55,6 +55,7 @@ class DocumentMetadata(StrictModel):
     title: str = Field(min_length=1, max_length=200)
     category: Category = "general"
     department: str = Field(default="ALL", pattern=r"^[A-Z0-9_-]{1,32}$")
+    issuing_department: str | None = Field(default=None, min_length=1, max_length=120)
     academic_year: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}$")
     effective_date: date | None = None
     expires_on: date | None = None
@@ -218,6 +219,7 @@ class DocumentView(StrictModel):
     title: str
     category: Category
     department: str
+    issuing_department: str | None = None
     academic_year: str | None
     effective_date: date | None
     expires_on: date | None

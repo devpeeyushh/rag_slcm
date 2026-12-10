@@ -42,6 +42,7 @@ class DocumentBundle(DocumentVersion):
     title: NonEmptyText
     category: Category
     department: NonEmptyText
+    issuing_department: NonEmptyText | None = None
     academic_year: NonEmptyText | None
     effective_date: date | None
     expires_on: date | None
