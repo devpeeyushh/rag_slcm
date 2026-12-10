@@ -1,0 +1,15 @@
+{
+  "question": "Where do I submit a scholarship application?",
+  "history": [],
+  "eligible_documents": [
+    {
+      "document_id": "55555555-5555-4555-8555-555555555555",
+      "version": 1
+    }
+  ],
+  "filters": {
+    "category": null,
+    "department": null,
+    "academic_year": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+    "students": {
+        "source": "data/students.csv",
+        "record_count": 400,
+        "columns": [
+            "student_id",
+            "name",
+            "branch",
+            "semester"
+        ]
+    },
+    "attendance": {
+        "source": "data/attendance.csv",
+        "record_count": 2000,
+        "columns": [
+            "student_id",
+            "course_id",
+            "total_classes",
+            "attended",
+            "attendance_percentage"
+        ]
+    },
+    "marks": {
+        "source": "data/marks.csv",
+        "record_count": 2000,
+        "columns": [
+            "student_id",
+            "course_id",
+            "internals",
+            "endsem",
+            "total_marks",
+            "grade"
+        ]
+    },
+    "courses": {
+        "source": "data/courses.csv",
+        "record_count": 120,
+        "columns": [
+            "course_id",
+            "course_name",
+            "semester",
+            "credits",
+            "faculty_id"
+        ]
+    },
+    "faculty": {
+        "source": "data/faculty.csv",
+        "record_count": 120,
+        "columns": [
+            "faculty_id",
+            "name",
+            "department"
+        ]
+    },
+    "timetable": {
+        "source": "data/timetable.csv",
+        "record_count": 600,
+        "columns": [
+            "day",
+            "semester",
+            "course_id",
+            "start_time",
+            "end_time",
+            "room",
+            "faculty_id"
+        ]
+    }
+}

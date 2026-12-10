@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "source_unavailable",
+    "message": "This source is no longer available.",
+    "request_id": "fixture-request-id"
+  }
+}

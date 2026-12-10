@@ -1,0 +1,37 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "document_id": {
+      "format": "uuid",
+      "title": "Document Id",
+      "type": "string"
+    },
+    "version": {
+      "minimum": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "chunk_count": {
+      "exclusiveMinimum": 0,
+      "title": "Chunk Count",
+      "type": "integer"
+    },
+    "collection_name": {
+      "title": "Collection Name",
+      "type": "string"
+    },
+    "embedding_model": {
+      "title": "Embedding Model",
+      "type": "string"
+    }
+  },
+  "required": [
+    "document_id",
+    "version",
+    "chunk_count",
+    "collection_name",
+    "embedding_model"
+  ],
+  "title": "IndexResult",
+  "type": "object"
+}

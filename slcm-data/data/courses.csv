@@ -1,0 +1,121 @@
+course_id,course_name,semester,credits,faculty_id
+CS101,Programming in C,1,3,F001
+CS102,Discrete Mathematics,1,3,F002
+CS103,Digital Systems,1,4,F003
+CS104,Data Structures,1,3,F004
+CS105,Computer Networks,1,3,F005
+CS301,Operating Systems,3,4,F006
+CS302,Database Systems,3,4,F007
+CS303,Algorithms,3,3,F008
+CS304,Software Engineering,3,3,F009
+CS305,Machine Learning,3,3,F010
+CS501,Applied Operating Systems,5,4,F011
+CS502,Applied Database Systems,5,3,F012
+CS503,Applied Algorithms,5,4,F013
+CS504,Applied Software Engineering,5,3,F014
+CS505,Applied Machine Learning,5,4,F015
+ME101,Engineering Mechanics,1,3,F016
+ME102,Engineering Drawing,1,4,F017
+ME103,Materials Science,1,4,F018
+ME104,Thermodynamics,1,4,F019
+ME105,Manufacturing Processes,1,4,F020
+ME301,Fluid Mechanics,3,4,F021
+ME302,Machine Design,3,3,F022
+ME303,Heat Transfer,3,3,F023
+ME304,Dynamics of Machines,3,4,F024
+ME305,CAD,3,4,F025
+ME501,Applied Fluid Mechanics,5,4,F026
+ME502,Applied Machine Design,5,4,F027
+ME503,Applied Heat Transfer,5,4,F028
+ME504,Applied Dynamics of Machines,5,4,F029
+ME505,Applied CAD,5,3,F030
+AU101,Engineering Mechanics,1,3,F031
+AU102,Vehicle Fundamentals,1,3,F032
+AU103,Engineering Drawing,1,4,F033
+AU104,Materials Science,1,4,F034
+AU105,Workshop Practice,1,4,F035
+AU301,Automotive Engines,3,3,F036
+AU302,Vehicle Dynamics,3,4,F037
+AU303,Transmission Systems,3,3,F038
+AU304,Automotive Electronics,3,4,F039
+AU305,Vehicle Testing,3,4,F040
+AU501,Applied Automotive Engines,5,4,F041
+AU502,Applied Vehicle Dynamics,5,3,F042
+AU503,Applied Transmission Systems,5,4,F043
+AU504,Applied Automotive Electronics,5,3,F044
+AU505,Applied Vehicle Testing,5,4,F045
+CH101,Engineering Chemistry,1,3,F046
+CH102,Process Calculations,1,4,F047
+CH103,Engineering Mathematics,1,3,F048
+CH104,Materials Science,1,3,F049
+CH105,Engineering Drawing,1,4,F050
+CH301,Chemical Thermodynamics,3,3,F051
+CH302,Fluid Mechanics,3,3,F052
+CH303,Heat Transfer,3,4,F053
+CH304,Mass Transfer,3,4,F054
+CH305,Reaction Engineering,3,3,F055
+CH501,Applied Chemical Thermodynamics,5,3,F056
+CH502,Applied Fluid Mechanics,5,3,F057
+CH503,Applied Heat Transfer,5,4,F058
+CH504,Applied Mass Transfer,5,4,F059
+CH505,Applied Reaction Engineering,5,4,F060
+IE101,Engineering Mathematics,1,4,F061
+IE102,Engineering Drawing,1,4,F062
+IE103,Manufacturing Basics,1,3,F063
+IE104,Engineering Mechanics,1,4,F064
+IE105,Statistics,1,4,F065
+IE301,Operations Research,3,4,F066
+IE302,Work Study,3,3,F067
+IE303,Quality Control,3,3,F068
+IE304,Production Planning,3,3,F069
+IE305,Supply Chain Management,3,3,F070
+IE501,Applied Operations Research,5,3,F071
+IE502,Applied Work Study,5,3,F072
+IE503,Applied Quality Control,5,3,F073
+IE504,Applied Production Planning,5,4,F074
+IE505,Applied Supply Chain Management,5,4,F075
+AE101,Engineering Mechanics,1,4,F076
+AE102,Engineering Drawing,1,3,F077
+AE103,Engineering Mathematics,1,3,F078
+AE104,Materials Science,1,3,F079
+AE105,Introduction to Flight,1,3,F080
+AE301,Aerodynamics,3,3,F081
+AE302,Aircraft Structures,3,3,F082
+AE303,Propulsion,3,3,F083
+AE304,Flight Mechanics,3,3,F084
+AE305,Aircraft Design,3,4,F085
+AE501,Applied Aerodynamics,5,4,F086
+AE502,Applied Aircraft Structures,5,4,F087
+AE503,Applied Propulsion,5,3,F088
+AE504,Applied Flight Mechanics,5,3,F089
+AE505,Applied Aircraft Design,5,4,F090
+BM101,Human Anatomy,1,4,F091
+BM102,Engineering Mathematics,1,3,F092
+BM103,Basic Electronics,1,3,F093
+BM104,Engineering Physics,1,4,F094
+BM105,Programming,1,3,F095
+BM301,Biomedical Instrumentation,3,4,F096
+BM302,Biomaterials,3,3,F097
+BM303,Medical Imaging,3,4,F098
+BM304,Biomechanics,3,3,F099
+BM305,Biomedical Signal Processing,3,3,F100
+BM501,Applied Biomedical Instrumentation,5,3,F101
+BM502,Applied Biomaterials,5,4,F102
+BM503,Applied Medical Imaging,5,4,F103
+BM504,Applied Biomechanics,5,4,F104
+BM505,Applied Biomedical Signal Processing,5,3,F105
+BT101,Cell Biology,1,3,F106
+BT102,Biochemistry,1,3,F107
+BT103,Engineering Mathematics,1,4,F108
+BT104,Microbiology,1,4,F109
+BT105,Chemistry,1,3,F110
+BT301,Genetics,3,4,F111
+BT302,Molecular Biology,3,4,F112
+BT303,Bioprocess Engineering,3,4,F113
+BT304,Immunology,3,3,F114
+BT305,Bioinformatics,3,3,F115
+BT501,Applied Genetics,5,3,F116
+BT502,Applied Molecular Biology,5,3,F117
+BT503,Applied Bioprocess Engineering,5,3,F118
+BT504,Applied Immunology,5,4,F119
+BT505,Applied Bioinformatics,5,3,F120

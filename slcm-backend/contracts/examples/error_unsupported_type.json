@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "unsupported_type",
+    "message": "Only PDF, DOCX and TXT files are supported.",
+    "request_id": "fixture-request-id"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "maxLength": 200,
+      "minLength": 1,
+      "title": "Title",
+      "type": "string"
+    },
+    "category": {
+      "default": "general",
+      "enum": [
+        "admissions",
+        "academics",
+        "exams",
+        "fees",
+        "scholarships",
+        "placements",
+        "general"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "department": {
+      "default": "ALL",
+      "pattern": "^[A-Z0-9_-]{1,32}$",
+      "title": "Department",
+      "type": "string"
+    },
+    "academic_year": {
+      "anyOf": [
+        {
+          "pattern": "^\\d{4}-\\d{2}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Academic Year"
+    },
+    "effective_date": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Effective Date"
+    },
+    "expires_on": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Expires On"
+    },
+    "visibility": {
+      "const": "students",
+      "default": "students",
+      "title": "Visibility",
+      "type": "string"
+    },
+    "source_url": {
+      "anyOf": [
+        {
+          "maxLength": 2048,
+          "pattern": "^https?://",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Source Url"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "document_id": {
+      "format": "uuid",
+      "title": "Document Id",
+      "type": "string"
+    },
+    "version": {
+      "minimum": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Sha256",
+      "type": "string"
+    },
+    "file_type": {
+      "enum": [
+        "pdf",
+        "docx",
+        "txt"
+      ],
+      "title": "File Type",
+      "type": "string"
+    }
+  },
+  "required": [
+    "title",
+    "document_id",
+    "version",
+    "sha256",
+    "file_type"
+  ],
+  "title": "ParseMetadata",
+  "type": "object"
+}

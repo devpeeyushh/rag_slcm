@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "forbidden",
+    "message": "Administrator access is required.",
+    "request_id": "fixture-request-id"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "unauthenticated",
+    "message": "Please log in.",
+    "request_id": "fixture-request-id"
+  }
+}

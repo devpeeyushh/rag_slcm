@@ -1,0 +1,135 @@
+{
+  "$defs": {
+    "EligibleDocument": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "format": "uuid",
+          "title": "Document Id",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "document_id",
+        "version"
+      ],
+      "title": "EligibleDocument",
+      "type": "object"
+    },
+    "Filters": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "anyOf": [
+            {
+              "enum": [
+                "admissions",
+                "academics",
+                "exams",
+                "fees",
+                "scholarships",
+                "placements",
+                "general"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Category"
+        },
+        "department": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Z0-9_-]{1,32}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Department"
+        },
+        "academic_year": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{4}-\\d{2}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Academic Year"
+        }
+      },
+      "title": "Filters",
+      "type": "object"
+    },
+    "HistoryMessage": {
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "enum": [
+            "user",
+            "assistant"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "content": {
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "content"
+      ],
+      "title": "HistoryMessage",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "question": {
+      "maxLength": 2000,
+      "minLength": 1,
+      "title": "Question",
+      "type": "string"
+    },
+    "history": {
+      "items": {
+        "$ref": "#/$defs/HistoryMessage"
+      },
+      "maxItems": 6,
+      "title": "History",
+      "type": "array"
+    },
+    "eligible_documents": {
+      "items": {
+        "$ref": "#/$defs/EligibleDocument"
+      },
+      "title": "Eligible Documents",
+      "type": "array"
+    },
+    "filters": {
+      "$ref": "#/$defs/Filters"
+    }
+  },
+  "required": [
+    "question",
+    "eligible_documents"
+  ],
+  "title": "RagRequest",
+  "type": "object"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "answered",
+  "answer": "Use the student portal. [1]",
+  "sources": [
+    {
+      "document_id": "55555555-5555-4555-8555-555555555555",
+      "version": 1,
+      "chunk_id": "44444444-4444-4444-8444-444444444444",
+      "title": "Synthetic Scholarship Guide",
+      "locator": {
+        "kind": "txt",
+        "page": null,
+        "section": null,
+        "paragraph": null,
+        "line_start": 2,
+        "line_end": 2
+      },
+      "excerpt": "Submit scholarship applications through the student portal."
+    }
+  ],
+  "metrics": {}
+}

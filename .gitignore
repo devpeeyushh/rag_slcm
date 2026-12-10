@@ -1,0 +1,16 @@
+.env
+**/.env
+**/.venv/
+**/node_modules/
+**/__pycache__/
+slcm-backend/data/
+**/dist/
+**/.pytest_cache/
+**/.ruff_cache/
+**/coverage/
+**/playwright-report/
+**/test-results/
+
+**/*.egg-info/
+.mypy_cache/
+**/.mypy_cache/

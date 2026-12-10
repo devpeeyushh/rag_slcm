@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "rate_limited",
+    "message": "Too many requests. Try again in one minute.",
+    "request_id": "fixture-request-id"
+  }
+}
