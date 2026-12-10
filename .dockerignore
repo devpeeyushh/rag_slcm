@@ -8,6 +8,8 @@
 slcm-backend/data/
 **/outputs
 **/work
+output/
+tmp/
 **/.env
 **/.env.*
 !**/.env.example
