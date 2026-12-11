@@ -27,7 +27,7 @@ Qdrant and PostgreSQL stay on the private Compose network. Uploaded source files
 
 ## Demo 
 
-- [Drive Link](https://drive.google.com/file/d/1KVvI0_4PWfO3oFasaOaQcdAvzxTbv23p/view?usp=drivesdk) — Sample policy document for testing document ingestion, retrieval, grounded answers and citations locally.
+- [Drive Link](https://drive.google.com/file/d/1KVvI0_4PWfO3oFasaOaQcdAvzxTbv23p/view?usp=drivesdk) — Google Drive link to the screen recording demonstrating the application's document ingestion, student dashboard and RAG chatbot workflows.
 
 ## Local frontend development
 
