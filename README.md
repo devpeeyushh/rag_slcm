@@ -25,6 +25,10 @@ The frontend now runs in remote mode in the combined Docker deployment. Nginx se
 
 Qdrant and PostgreSQL stay on the private Compose network. Uploaded source files and database/vector data persist in Docker volumes. The Gemini key is sent only to the backend containers; document embeddings are generated locally by FastEmbed. Without a valid key, sign-in and non-RAG pages can still work, but policy indexing and answers will fail.
 
+## Demo assets
+
+- [Synthetic SLCM Demo Policy – PDF](https://drive.google.com/file/d/1KVvI0_4PWfO3oFasaOaQcdAvzxTbv23p/view?usp=drivesdk) — Sample policy document for testing document ingestion, retrieval, grounded answers and citations locally.
+
 ## Local frontend development
 
 For Vite hot reload, copy slcm-frontend/.env.example to slcm-frontend/.env, start the backend on port 8000, and run npm ci then npm run dev from slcm-frontend. Set APP_ORIGIN=http://localhost:5173 in the backend environment while using the Vite UI; restore APP_ORIGIN=http://localhost:8080 for the Compose UI. The Vite proxy keeps API requests same-origin to the browser.
