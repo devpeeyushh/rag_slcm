@@ -25,9 +25,9 @@ The frontend now runs in remote mode in the combined Docker deployment. Nginx se
 
 Qdrant and PostgreSQL stay on the private Compose network. Uploaded source files and database/vector data persist in Docker volumes. The Gemini key is sent only to the backend containers; document embeddings are generated locally by FastEmbed. Without a valid key, sign-in and non-RAG pages can still work, but policy indexing and answers will fail.
 
-## Demo assets
+## Demo 
 
-- [Synthetic SLCM Demo Policy – PDF](https://drive.google.com/file/d/1KVvI0_4PWfO3oFasaOaQcdAvzxTbv23p/view?usp=drivesdk) — Sample policy document for testing document ingestion, retrieval, grounded answers and citations locally.
+- [Drive Link](https://drive.google.com/file/d/1KVvI0_4PWfO3oFasaOaQcdAvzxTbv23p/view?usp=drivesdk) — Sample policy document for testing document ingestion, retrieval, grounded answers and citations locally.
 
 ## Local frontend development
 
